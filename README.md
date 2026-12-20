@@ -15,7 +15,7 @@ saw it through without exemption
 
 ![Repo Size](https://img.shields.io/github/repo-size/unpredictable-arcane/Wishes?style=for-the-badge)
 ![Last Commit](https://img.shields.io/github/last-commit/unpredictable-arcane/Wishes?path=MonIce&style=for-the-badge)
-![Lines of Code](https://ghloc.vercel.app/api/unpredictable-arcane/Wishes/badge?filter=.py$&style=for-the-badge)
+![Code Size](https://img.shields.io/github/languages/code-size/unpredictable-arcane/Wishes?style=for-the-badge)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
