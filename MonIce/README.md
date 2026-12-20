@@ -37,5 +37,5 @@ FastAPI generates interactive docs automatically:
 |--------|---------------------|----------------------------------------------|
 | GET    | `/`                 | Welcome message                              |
 | GET    | `/menu`             | List all menu items, optionally by category  |
-| GET    | `/menu/{item_id}`   | Get a single menu item by ID                 |
+| GET    | `/menu/{items_id}`   | Get a single menu item by ID                 |
  
