@@ -22,7 +22,7 @@ async def pincode_not_found_handler(request: Request, exc:PinCodeNotFoundError):
     )
 
 
-async def pincode_not_found_handler(request: Request, exc:InvalidPinCodeError):
+async def invalid_pinCode_handler(request: Request, exc:InvalidPinCodeError):
     return JSONResponse(
         status_code=400,
         content={
