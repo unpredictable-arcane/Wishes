@@ -10,7 +10,13 @@ class Review(SQLModel, Table=True):
     comment: str
     creater_at: datetime = Field(default_factory=datetime.now)
 
-class ReviewRead(SQLModel):
+class ReviewCreate(SQLModel):
+    Play_name: str
+    reviewer_name: str
+    rating: int
+    comment: str
+
+class ReadReview(SQLModel):
     id: int
     Play_name: str
     reviewer_name: str
