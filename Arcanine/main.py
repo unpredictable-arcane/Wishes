@@ -1,6 +1,7 @@
 from fastapi import FastAPI 
 from contextlib import asynccontextmanager
 from database import create_tables
+from routes.reviews import router as reviews_router
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
@@ -16,6 +17,9 @@ app = FastAPI(
     description="Reviews API for Pokémon based threatre",
     lifespan=lifespan
 )
+
+app.include_router(reviews_router)
+# now anything which starts with /reviews will automatically handled by this routing configuration
 
 @app.get("/")
 def root():
