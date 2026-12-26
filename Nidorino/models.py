@@ -38,7 +38,7 @@ class OrderCreate(SQLModel):
 #OrderUpdate
 #Status (OrderStatus)
 #delivery_address(Optional)
-class OrderUpdateStatus(SQLModel):
+class OrderUpdate(SQLModel):
     status: Optional[OrderStatus]= None
     delivery_address: Optional[str] = None
 #we had left the status optional because the patch method only sends the partial things
