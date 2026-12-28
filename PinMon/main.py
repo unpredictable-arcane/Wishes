@@ -10,7 +10,7 @@ from exceptions import (
 from data import pincode_db
 from models import LocationResponse, BulkRequest, BulkResponse
 app = FastAPI(
-    title="Pincode Alot API",
+    title="Pincode lookup API",
     description="Auto track the city & state just from pincode"
 )
 
