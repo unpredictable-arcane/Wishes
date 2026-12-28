@@ -38,8 +38,8 @@ class BulkRequest(BaseModel):
 
 class BulkResponse(BaseModel):
     status:str = "success"
-    found:str
-    not_found: str
+    found: int
+    not_found: int
     results: list[LocationResponse]
     missing: list[str]
 
